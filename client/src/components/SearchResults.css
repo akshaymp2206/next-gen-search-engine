@@ -1,0 +1,112 @@
+
+.results-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #101e35,
+    #0a1426 55%,
+    #080d18
+  );
+  color: #f1f5ff;
+}
+
+.results-navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.results-logo {
+  border: none;
+  background: transparent;
+  color: #80b9f8;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.back-btn {
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+}
+
+.results-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 24px;
+}
+
+.results-container h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.results-query {
+  color: #aabbd3;
+  margin-bottom: 12px;
+}
+
+.results-query span {
+  color: #80b9f8;
+}
+
+.results-count {
+  color: #8295b0;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.result-card {
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.035);
+  transition: 0.2s;
+}
+
+.result-card:hover {
+  border-color: rgba(96, 165, 250, 0.4);
+  background: rgba(59, 130, 246, 0.07);
+}
+
+.result-source {
+  color: #80b9f8;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.result-title {
+  display: block;
+  color: #d8e9ff;
+  font-size: 19px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 7px;
+}
+
+.result-title:hover {
+  color: #80b9f8;
+}
+
+.result-url {
+  color: #7e94b1;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.result-description {
+  color: #aabbd3;
+  font-size: 14px;
+  line-height: 1.7;
+}
